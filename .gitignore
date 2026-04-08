@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.DS_Store
+.streamlit/
+data/raw/
+data/images/
+data/processed/
+data/models/
+*.pt
+*.pth
+*.parquet
+*.joblib
+*.log
